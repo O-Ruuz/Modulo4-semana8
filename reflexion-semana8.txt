@@ -1,0 +1,8 @@
+La seguridad digital y la protección de plataformas usadas por comunidades 
+son muy importantes debido a que garantizan, valga la redundancia, la seguridad 
+y la confianza a las plataformas tecnológicas y esto a su vez incentiva la 
+participación de la ciudadanía. Para lograr esto, las plataformas recurren al 
+cifrado, autenticación y control de acceso para proteger la información 
+sensible de cada uno de sus usuarios y por ende, evitan el robo, pérdida o 
+filtración de la misma, la suplantación de la identidad y los ataques a los
+servidores que podrían afectar el servicio.  

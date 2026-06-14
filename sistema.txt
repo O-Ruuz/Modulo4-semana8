@@ -1,0 +1,7 @@
+El comando uname -a muestra información detallada sobre el sistema operativo 
+y el hardware de mi dispositivo. 
+El comando whoami muestra el usuario con el que inicié sesión en mi dispositivo.
+ 
+Considero que saber la información del sistema es útil cuando se administra un 
+servidor especialmente porque permite verificar la compatibilidad de ciertos 
+programas y solucionar problemas.  
